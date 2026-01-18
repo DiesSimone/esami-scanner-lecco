@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Dati Diploma Lecco - Ricerca Scuole</title>
+</head>
+<body>
+    <h1>Dati Diploma Lecco</h1>
+    <hr>
+    
+    <form action="" id="form">
+        <label for="nome-scuola">Inserisci il nome della scuola:</label>
+        <input type="text" name="nome-scuola" id="nome-scuola" placeholder="Es. Greppi">
+        
+        <label for="tipologia">Inserisci il tipo di scuola tra le seguenti:</label>
+        <select name="tipologia" id="tipologia">
+            <option value="liceo">Liceo</option>
+            <option value="istituto tecnico">Istituto Tecnico</option>
+            <option value="istituto professionale">Istituto Professionale</option>
+        </select>
+        
+        <label for="anno-scolastico">Inserisci l'anno scolastico desiderato:</label>
+        <select name="anno-scolastico" id="anno-scolastico">
+            <option value="2024/2025">2024-2025</option>
+            <option value="2023/2024">2023-2024</option>
+            <option value="2022/2023">2022-2023</option>
+            <option value="2021/2022">2021-2022</option>
+            <option value="2020/2021">2020-2021</option>
+        </select>
+        
+        <input type="submit" name="submit" id="submit-btn" value="Cerca Scuole">
+    </form>
+    
+    <div id="school-tabs"></div>
+
+    <script src="index.js"></script>
+</body>
+</html>
