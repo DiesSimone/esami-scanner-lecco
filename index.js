@@ -10,8 +10,6 @@ let filteredData;
 async function getData(){
     response = await fetch("https://www.dati.lombardia.it/resource/2nxk-u33b.json");
     data = await response.json();
-    console.log(data);
-    console.log(typeof data);
 }
 
 form.addEventListener("submit", (e) => {
